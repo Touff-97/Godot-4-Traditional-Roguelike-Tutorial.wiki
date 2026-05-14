@@ -1,6 +1,6 @@
 I will not mince words. This tutorial will be the most faithful to the RogueBasin tutorial, as a Godot game can be. I don't want complex scenes with hundreds of nodes just for a player character (at least to start with). But I also don't want to fully let go of some amazing features like signals and composition, out of the box. Let's freaking do this!
 
-* [text](https://github.com/Touff-97/Godot-4-Traditional-Roguelike-Tutorial/wiki/Part-0:-Set-up)Part 0: Set up
+* [Part 0](https://github.com/Touff-97/Godot-4-Traditional-Roguelike-Tutorial/wiki/Part-0:-Set-up): Set up
 * Part 1: Graphics
 * Part 2: The object and the map
 * Part 3: The dungeon
