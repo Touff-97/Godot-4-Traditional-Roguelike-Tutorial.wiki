@@ -18,4 +18,4 @@ But, hold on a minute! You'll notice after resizing the window that it doesn't s
 
 And that's basically it. You can continue to tweak whichever setting you want. If there's any more to set up afterwards, I'll briefly mention it.
 
-[Go on to the next part]()
+[Go on to the next part](https://github.com/Touff-97/Godot-4-Traditional-Roguelike-Tutorial/wiki/Part-1:-Graphics)
