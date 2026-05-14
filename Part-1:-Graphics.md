@@ -118,4 +118,4 @@ Now also replacing the original screen coordinates with the newly created variab
 
 And with that we're done!
 
-[Go on to the next part]()
+[Previous part](https://github.com/Touff-97/Godot-4-Traditional-Roguelike-Tutorial/wiki/Part-0:-Set-up) | [Go on to the next part]()
