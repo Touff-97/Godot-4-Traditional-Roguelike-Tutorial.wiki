@@ -26,9 +26,7 @@ After this, we can set up a few global settings like this:
 
 ```
 const LIMIT_FPS = 20
-
 const SCREEN_WIDTH = 80
-
 const SCREEN_HEIGHT = 50
 ```
 
@@ -36,7 +34,6 @@ Then, in the _ready function, you can optionally cap the FPS to 20. Recommended 
 
 ```
 func _ready() -> void:
-
     Engine.set_max_fps(LIMIT_FPS)
 ```
 
@@ -44,9 +41,7 @@ Finally, we'll add an '@' symbol to represent the player on the screen. Inside t
 
 ```
 func _process(_delta: float) -> void:
-
     tile_map_layer.clear()
-
     tile_map_layer.set_cell(Vector2i(1, 1), 0, Vector2i(10, 3))
 ```
 
@@ -64,7 +59,6 @@ To do this, we'll copy the original tutorial directly and set up two new variabl
 
 ```
 var player_x : int = SCREEN_WIDTH / 2.0
-
 var player_y : int = SCREEN_HEIGHT / 2.0
 ```
 
@@ -72,7 +66,6 @@ We specify it as an int so that Godot doesn't have to waste time evaluating the 
 
 ```
 var player_x : int = floori(SCREEN_WIDTH / 2.0)
-
 var player_y : int = floori(SCREEN_HEIGHT / 2.0)
 ```
 
@@ -82,21 +75,13 @@ Now that we have the player's coordinates ready, we can go ahead and write some 
 
 ```
  func handle_keys() -> void:
-
      if Input.is_action_pressed("ui_up", true):
-
          player_y -= 1
-
      if Input.is_action_pressed("ui_down", true):
-
          player_y += 1
-
      if Input.is_action_pressed("ui_left", true):
-
          player_x -= 1
-
      if Input.is_action_pressed("ui_right", true):
-
          player_x += 1
 ```
 
@@ -106,11 +91,8 @@ You can add a call to this new function in the _process function:
 
 ```
 func _process(_delta: float) -> void:
-
     tile_map_layer.clear()
-
     tile_map_layer.set_cell(Vector2i(player_x, player_y), 0, Vector2i(10, 3))
-
     handle_keys()
 ```
 
