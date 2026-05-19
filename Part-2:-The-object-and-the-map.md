@@ -148,10 +148,10 @@ func _process(_delta: float) -> void:
     render_all()
 
     # Make tiles solid
-        map[22][30].blocked = true
-        map[22][30].block_sight = true
-        map[22][50].blocked = true
-        map[22][50].block_sight = true
+    map[22][30].blocked = true
+    map[22][30].block_sight = true
+    map[22][50].blocked = true
+    map[22][50].block_sight = true
 
     # Listen for player input
     handle_keys()
