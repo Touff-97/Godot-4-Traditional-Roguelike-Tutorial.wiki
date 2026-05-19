@@ -198,4 +198,4 @@ In Godot, we can use this 'get_vector' function to simplify the direction logic,
 
 
 
-[Previous part](https://github.com/Touff-97/Godot-4-Traditional-Roguelike-Tutorial/wiki/Part-1%3A-Graphics) | [Go on to the next part]()
+[Previous part](https://github.com/Touff-97/Godot-4-Traditional-Roguelike-Tutorial/wiki/Part-1%3A-Graphics) | [Go on to the next part](https://github.com/Touff-97/Godot-4-Traditional-Roguelike-Tutorial/wiki/Part-3:-The-Dungeon)
